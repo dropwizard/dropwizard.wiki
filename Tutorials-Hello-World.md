@@ -1,4 +1,6 @@
-Welcome to the world of **dropwizard**. With this example, you'll have an simple, fully
+# How to build a super-scalable enterprise Hello World service with Dropwizard.
+
+Welcome to the world of **Dropwizard**. With this example, you'll have an simple, fully
 instrumented "Hello, World" application up and running in minutes. Let's do it.
 
 Make sure you have [simple-build-tool](http://code.google.com/p/simple-build-tool/) installed.
