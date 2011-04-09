@@ -5,14 +5,19 @@ Now start kicking some ass. We don't have nearly enough [[documentation]] right 
 # [[Tutorials]]
 Get started with Dropwizard.
 
+* [[How to build a super-scalable enterprise Hello World service.|Tutorials-HelloWorld]]
+
 # [[Topic Guides]]
 How to do various Dropwizardy things.
 
-  * [[writing a health check|Topics-HealthCheck]]
-  * [[writing a module]]
-  * [[writing a command]]
-  * [[writing a managed class]]
-  * [[writing a resource]]
+* [[Adding A Health Check|Topics-HealthChecks]]
+* [[Adding A Resource|Topics-Resources]]
+* [[Adding A Module|Topics-Modules]]
+* [[Adding A Command|Topics-Commands]]
+* [[Adding A Managed Class|Topics-LifecycleManagement]]
 
-# [[Trouble Shooting]]
+# [[Troubleshooting]]
 What to do when you encounter a sadness.
+
+* [[Problems with Guice?|Troubleshooting-Guice]]
+* [[Problems with Jersey?|Troubleshooting-Jersey]]
