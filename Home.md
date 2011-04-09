@@ -1,6 +1,6 @@
 # Welcome to Dropwizard
 
-Now start kicking some ass.
+Now start kicking some ass. We don't have nearly enough [[documentation]] right now.
 
 # [[Tutorials]]
 Get started with Dropwizard.
