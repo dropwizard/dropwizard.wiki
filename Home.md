@@ -1,3 +1,7 @@
+# Welcome to Dropwizard
+
+Now start kicking some ass.
+
 # [[Tutorials]]
 Get started with Dropwizard.
 
