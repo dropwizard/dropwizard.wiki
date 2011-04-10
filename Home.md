@@ -3,10 +3,10 @@
 Now start kicking some ass. We don't have nearly enough [[documentation]] right now.
 
 # [[Tutorials]]
-Get started with Dropwizard.
+The quickest way to go from zero to hero using Dropwizard.
 
-### [[How to build a super-scalable enterprise Hello World service.|Tutorials-HelloWorld]]
-Start here to begin kicking ass and taking names using Dropwizard in the time it takes you to download a bunch of JARs.
+* **[[How to build a super-scalable enterprise Hello World service.|Tutorials-HelloWorld]]**: Start here to begin kicking ass and taking names using Dropwizard in the time it takes you to download a bunch of JARs.
+* **[[How to deploy a Dropwizard service]]**: Start here for a straight-forward example of taking a Dropwizard service out into the real world.
 
 # [[Topic Guides]]
 How to do various Dropwizardy things.
