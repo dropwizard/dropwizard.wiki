@@ -3,7 +3,7 @@ We should have four different types of documentation:
 * **Tutorials/Getting Started**: Give users a "win" moment within 30 minutes without lying about pain points.
 * **Topic Guides/HOWTOs**: Explain concepts and functionality in detail, ideally including explanation of "why".
 * **Reference Documentation**: Explain what each class/method/etc does, how they're used, etc.
-* ***Troubleshooting**: Answering questions asked in anger. Should help pissed off people solve problems.
+* **Troubleshooting**: Answering questions asked in anger. Should help pissed off people solve problems.
 
 The docs for each area should contain these elements:
 
