@@ -6,7 +6,6 @@ It's a little bit of opinionated glue code which bangs together a set of librari
 
 - [Jetty](http://www.eclipse.org/jetty/) for HTTP servin'.
 - [Jersey](http://jersey.java.net/) for REST modelin'.
-- [Guice](http://code.google.com/p/google-guice/) for dependency injectin'.
 - [Fig](https://github.com/codahale/fig) for JSON configurin'.
 - [Jerkson](https://github.com/codahale/jerkson)/[Jackson](http://jackson.codehaus.org) for JSON parsin' and generatin'.
 - [Logula](https://github.com/codahale/logula)/[Log4j](http://logging.apache.org/log4j/1.2/) for loggin'.
