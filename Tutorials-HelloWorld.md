@@ -3,7 +3,7 @@
 Welcome to the world of **Dropwizard**. With this example, you'll have an simple, fully
 instrumented "Hello, World" service up and running in minutes. Let's do it.
 
-Make sure you have [simple-build-tool](http://code.google.com/p/simple-build-tool/) installed.
+Make sure you have [simple-build-tool](https://github.com/harrah/xsbt/wiki) installed.
 
 1. Clone this example repo.
 
