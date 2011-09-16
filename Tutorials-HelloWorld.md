@@ -3,7 +3,7 @@
 Welcome to the world of **Dropwizard**. With this example, you'll have an simple, fully
 instrumented "Hello, World" service up and running in minutes. Let's do it.
 
-Make sure you have [simple-build-tool](http://code.google.com/p/simple-build-tool/) installed.
+Make sure you have [simple-build-tool](http://code.google.com/p/simple-build-tool/) (sbt-launch-0.7.7.jar) installed.
 
 1. Clone this example repo.
 
@@ -13,8 +13,8 @@ Make sure you have [simple-build-tool](http://code.google.com/p/simple-build-too
 
 3. Now we'll easily build a fat JAR of our project and its dependencies:
 
-       sbt update
-       sbt assembly
+        sbt update
+        sbt assembly
 
    The `sbt assembly` command uses [assembly-sbt](https://github.com/codahale/assembly-sbt) (included with the example) 
    to handle the hard work. That JAR should end up somewhere like 
