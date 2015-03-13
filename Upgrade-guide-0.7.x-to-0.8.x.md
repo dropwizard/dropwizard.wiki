@@ -49,5 +49,30 @@ final Response response = target
 assertThat(response.getStatus()).isEqualTo(Response.Status.OK.getStatusCode());
 
 final User user = response.readEntity(User.class);
-assertThat(user.getId()).isEqualTo(2L);
+assertThat(user.getId()).isEqualTo(1L);
+assertThat(user.getFirstName()).isEqualTo("John");
+assertThat(user.getLastName()).isEqualTo("Doe");
+```
+
+## Executing a POST request
+
+```
+final WebTarget target = ClientBuilder.newClient().target(
+        String.format("http://localhost:%d/api/user", RULE.getLocalPort()));
+
+final User user = new User(0L, "John", "Doe");
+
+final Response response = target
+        .request(MediaType.APPLICATION_JSON_TYPE)
+        .accept(MediaType.APPLICATION_JSON_TYPE)
+        .post(Entity.json(user));
+
+assertThat(response.getStatus()).isEqualTo(Response.Status.CREATED.getStatusCode());
+
+final URI location = response.getLocation();
+assertThat(location).isNotNull();
+
+final String path = location.getPath();
+final long newId = Long.parseLong(path.substring(path.lastIndexOf("/") + 1));
+assertThat(newId).isGreaterThan(0);
 ```
