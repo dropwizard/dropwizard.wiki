@@ -1,3 +1,7 @@
+# Important Information
+
+This guide is not complete! I wrote down my personal experience upgrading a simple application from Dropwizard 0.7.1 to 0.8.0. Please feel free to modify this page and add more hints!
+
 # Migration of Apache Commons Lang
 
 The classes were moved to a new package. You have to update the corresponding imports:
@@ -12,7 +16,7 @@ Instead of the FEST assertions you should use the AssertJ assertions:
 search for: `org.fest.assertions.api.Assertions.`  
 replace with: `org.assertj.core.api.Assertions.`
 
-# Custom URL pattern
+# Migration of custom URL pattern
 
 If you set a custom URL pattern in your application `run` method you should move the definition to your configuration file:
 
@@ -25,4 +29,25 @@ Add to configuration file (example):
 ```
 server:
   rootPath: '/api/*'
+```
+
+# Migration of Jersey
+
+This is not a simple "search and replace" migration, so I show you a few examples of often used code snippets for integration testing:
+
+## Executing a GET request
+
+```
+final WebTarget target = ClientBuilder.newClient().target(
+        String.format("http://localhost:%d/api/user/1", RULE.getLocalPort()));
+
+final Response response = target
+        .request(MediaType.APPLICATION_JSON_TYPE)
+        .accept(MediaType.APPLICATION_JSON_TYPE)
+        .get();
+
+assertThat(response.getStatus()).isEqualTo(Response.Status.OK.getStatusCode());
+
+final User user = response.readEntity(User.class);
+assertThat(user.getId()).isEqualTo(2L);
 ```
