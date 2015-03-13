@@ -5,7 +5,7 @@ The classes were moved to a new package. You have to update the corresponding im
 search for: `org.apache.commons.lang.`  
 replace with: `org.apache.commons.lang3.`
 
-# Use new assertions
+# Use assertions from AssertJ
 
 Instead of the FEST assertions you should use the AssertJ assertions:
 
