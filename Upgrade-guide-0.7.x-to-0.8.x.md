@@ -35,6 +35,15 @@ server:
 
 This is not a simple "search and replace" migration, so I show you a few examples of often used code snippets for integration testing:
 
+## Dropwizard Class Rule
+
+The class rule was not modified. It is shown here because it is used in the examples below.
+
+```
+@ClassRule
+public static final DropwizardAppRule<SportChefConfiguration> RULE = new DropwizardAppRule<>(App.class, "config.yaml");
+```
+
 ## Executing a GET request
 
 ```
