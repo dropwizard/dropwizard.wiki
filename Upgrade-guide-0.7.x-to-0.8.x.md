@@ -85,3 +85,21 @@ final String path = location.getPath();
 final long newId = Long.parseLong(path.substring(path.lastIndexOf("/") + 1));
 assertThat(newId).isGreaterThan(0);
 ```
+
+## Executing a empty PUT request
+Jersey 2 does not by default allow empty PUT or DELETE requests.
+If you want to enable this, you have to add a configuration parameter
+
+```
+Client client = ClientBuilder.newClient();
+client.property(ClientProperties.SUPPRESS_HTTP_COMPLIANCE_VALIDATION, true);
+WebTarget target = client.target(
+        String.format("http://localhost:%d/api/user", RULE.getLocalPort()));
+
+Response response = target
+        .request()
+        .put(null);
+
+assertThat(response.getStatus()).isEqualTo(Response.Status.OK.getStatusCode());
+
+```
