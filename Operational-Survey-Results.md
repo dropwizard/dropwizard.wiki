@@ -1,1 +1,0 @@
-![](https://lh5.googleusercontent.com/-nTuHrbtSWUc/VRQba5-_44I/AAAAAAAAWVk/y3bb5gQRPMc/w1730-h1115-no/Screen%2BShot%2B2015-03-26%2Bat%2B10.38.53%2BAM.png)
