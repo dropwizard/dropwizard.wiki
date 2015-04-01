@@ -103,3 +103,17 @@ Response response = target
 assertThat(response.getStatus()).isEqualTo(Response.Status.OK.getStatusCode());
 
 ```
+
+## Request/response filters
+
+If you previously used jersey container filters in your Dropwizard app, getContainerRequestFilters() will now fail to resolve:
+```java
+env.jersey().getResourceConfig().getContainerRequestFilters().add(new AuthorizedFilter());
+```
+
+You might need to rewrite the filter to jax-rs 2.0 and then you may use the one and only .register() instead:
+My filters used imports from *jersey.spi.container* and needed to be rewritten for jersey 2.x.
+See: https://jersey.java.net/documentation/latest/user-guide.html#d0e9571
+```java
+env.jersey().register(new AuthorizationFilter());
+```
