@@ -1,6 +1,6 @@
 # MigratingAuth
 
-[Working upgrade of example app from 8.1 to 9](https://github.com/dropwizard/dropwizard/compare/v0.8.1...carlo-rtr:upgradeDW8to9)
+See Diff [Working upgrade of example app from 8.1 to 9](https://github.com/dropwizard/dropwizard/compare/v0.8.1...carlo-rtr:upgradeDW8to9)
 
 1. Any custom types representing a User need to implement the `Principal` interface 
 2. in your `Application#run` add `environment.jersey().register(RolesAllowedDynamicFeature.class);`
