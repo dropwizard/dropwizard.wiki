@@ -42,3 +42,6 @@
 				    .setAuthenticator(new ExampleAuthenticator())
 				    .setRealm("SUPER SECRET STUFF")
 				    .setSecurityContextFunction(securityContextFunction).buildAuthFilter();
+5. Register `AuthDynamicFeature` with your `AuthFilter`
+`        environment.jersey().register(new AuthDynamicFeature(userBasicCredentialAuthFilter);`
+
