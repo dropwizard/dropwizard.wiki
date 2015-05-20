@@ -46,8 +46,8 @@
 `environment.jersey().register(new AuthDynamicFeature(userBasicCredentialAuthFilter));`
 6. Register the `AuthValueFactoryProvider.Binder` so with your custom user type if you have one
 `environment.jersey().register(new AuthValueFactoryProvider.Binder(User.class));`
-7. Annotate resources methods that already have @Auth with `@RolesAllowed("admin")` where admin is a role
+7. Annotate resources methods that already have `@Auth` with `@RolesAllowed("admin")` where admin is a role
 
-    ⇒  curl testUser:secret@localhost:8080/protected
+    curl testUser:secret@localhost:8080/protected
     Hey there, testUser. You know the secret!%
 
