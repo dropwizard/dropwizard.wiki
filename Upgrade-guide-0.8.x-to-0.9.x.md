@@ -35,3 +35,9 @@
 				            };
 				        }
 				    };
+4. Create an `AuthFilter` using your `Authenticator` and `SecurityContextFunction` 
+        final BasicCredentialAuthFilter<User> userBasicCredentialAuthFilter =
+            new BasicCredentialAuthFilter.Builder<User, ExampleAuthenticator>()
+            .setAuthenticator(new ExampleAuthenticator())
+            .setRealm("SUPER SECRET STUFF")
+            .setSecurityContextFunction(securityContextFunction).buildAuthFilter();
