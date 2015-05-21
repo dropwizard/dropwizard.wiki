@@ -64,7 +64,7 @@ final User user = response.readEntity(User.class);
 assertThat(user.getId()).isEqualTo(1L);
 assertThat(user.getFirstName()).isEqualTo("John");
 assertThat(user.getLastName()).isEqualTo("Doe");
-````java
+````
 
 ## Executing a POST request
 
