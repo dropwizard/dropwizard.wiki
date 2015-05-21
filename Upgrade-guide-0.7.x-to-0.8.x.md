@@ -4,7 +4,7 @@ Checkout [Migration discussion 0.7.1 to 0.8.0](https://groups.google.com/forum/#
 
 # Important Information
 
-This guide is not complete! I wrote down my personal experience upgrading a simple application from Dropwizard 0.7.1 to 0.8.0. Please feel free to modify this page and add more hints!
+This guide is not complete. I wrote down my personal experience upgrading a simple application from Dropwizard 0.7.1 to 0.8.0. Please feel free to modify this page and add more hints!
 
 # Migration of Apache Commons Lang
 
@@ -39,7 +39,7 @@ server:
 
 # Migration of Jersey
 
-This is not a simple "search and replace" migration, so I show you a few examples of often used code snippets for integration testing:
+This is not a simple *search and replace* migration, so I show you a few examples of often used code snippets for integration testing:
 
 ## Dropwizard Class Rule
 
@@ -117,13 +117,16 @@ assertThat(response.getStatus()).isEqualTo(Response.Status.OK.getStatusCode());
 If you previously used jersey container filters in your Dropwizard app, `getContainerRequestFilters()` will now fail to resolve:
 
 ````java
-env.jersey().getResourceConfig().getContainerRequestFilters().add(new AuthorizedFilter());
+env.jersey()
+.getResourceConfig()
+.getContainerRequestFilters()
+.add(new AuthorizedFilter());
 ````
 
 You might need to rewrite the filter to JAX-RS 2.0 and then you may use the one and only `.register()` instead. 
 
 My filters used imports from *jersey.spi.container* and needed to be rewritten for Jersey 2.x.
-See [this] (https://jersey.java.net/documentation/latest/user-guide.html#d0e9571)
+See [this] (https://jersey.java.net/documentation/latest/user-guide.html#d0e9571).
 
 ````java
 env.jersey().register(new AuthorizationFilter());
