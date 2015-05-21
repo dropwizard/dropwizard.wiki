@@ -49,7 +49,7 @@ public static final DropwizardAppRule<SportChefConfiguration> RULE =
 
 ## Executing a GET request
 
-```
+````java
 final WebTarget target = ClientBuilder.newClient().target(
         String.format("http://localhost:%d/api/user/1", RULE.getLocalPort()));
 
@@ -64,7 +64,7 @@ final User user = response.readEntity(User.class);
 assertThat(user.getId()).isEqualTo(1L);
 assertThat(user.getFirstName()).isEqualTo("John");
 assertThat(user.getLastName()).isEqualTo("Doe");
-```
+````java
 
 ## Executing a POST request
 
