@@ -1,3 +1,7 @@
+# First
+
+Checkout [Migration discussion 0.7.1 to 0.8.0](https://groups.google.com/forum/#!topic/dropwizard-dev/VInOW_ebiAc) at the `dropwizard-dev` mailing list.
+
 # Important Information
 
 This guide is not complete! I wrote down my personal experience upgrading a simple application from Dropwizard 0.7.1 to 0.8.0. Please feel free to modify this page and add more hints!
