@@ -21,15 +21,17 @@ replace with: `org.assertj.core.api.Assertions.`
 If you set a custom URL pattern in your application `run` method you should move the definition to your configuration file:
 
 Remove from Java code (example):
-```
+
+````java
 environment.jersey().setUrlPattern("/api/*");
-```
+````
 
 Add to configuration file (example):
-```
+
+````yaml
 server:
   rootPath: '/api/*'
-```
+````
 
 # Migration of Jersey
 
@@ -39,10 +41,11 @@ This is not a simple "search and replace" migration, so I show you a few example
 
 The class rule was not modified. It is shown here because it is used in the examples below.
 
-```
+````java
 @ClassRule
-public static final DropwizardAppRule<SportChefConfiguration> RULE = new DropwizardAppRule<>(App.class, "config.yaml");
-```
+public static final DropwizardAppRule<SportChefConfiguration> RULE = 
+                    new DropwizardAppRule<>(App.class, "config.yaml");
+````
 
 ## Executing a GET request
 
@@ -65,7 +68,7 @@ assertThat(user.getLastName()).isEqualTo("Doe");
 
 ## Executing a POST request
 
-```
+````java
 final WebTarget target = ClientBuilder.newClient().target(
         String.format("http://localhost:%d/api/user", RULE.getLocalPort()));
 
@@ -84,13 +87,14 @@ assertThat(location).isNotNull();
 final String path = location.getPath();
 final long newId = Long.parseLong(path.substring(path.lastIndexOf("/") + 1));
 assertThat(newId).isGreaterThan(0);
-```
+````
 
 ## Executing a empty PUT request
+
 Jersey 2 does not by default allow empty PUT or DELETE requests.
 If you want to enable this, you have to add a configuration parameter
 
-```
+````java
 Client client = ClientBuilder.newClient();
 client.property(ClientProperties.SUPPRESS_HTTP_COMPLIANCE_VALIDATION, true);
 WebTarget target = client.target(
@@ -102,18 +106,21 @@ Response response = target
 
 assertThat(response.getStatus()).isEqualTo(Response.Status.OK.getStatusCode());
 
-```
+````
 
 ## Request/response filters
 
-If you previously used jersey container filters in your Dropwizard app, getContainerRequestFilters() will now fail to resolve:
-```java
-env.jersey().getResourceConfig().getContainerRequestFilters().add(new AuthorizedFilter());
-```
+If you previously used jersey container filters in your Dropwizard app, `getContainerRequestFilters()` will now fail to resolve:
 
-You might need to rewrite the filter to jax-rs 2.0 and then you may use the one and only .register() instead:
-My filters used imports from *jersey.spi.container* and needed to be rewritten for jersey 2.x.
-See: https://jersey.java.net/documentation/latest/user-guide.html#d0e9571
-```java
+````java
+env.jersey().getResourceConfig().getContainerRequestFilters().add(new AuthorizedFilter());
+````
+
+You might need to rewrite the filter to JAX-RS 2.0 and then you may use the one and only `.register()` instead. 
+
+My filters used imports from *jersey.spi.container* and needed to be rewritten for Jersey 2.x.
+See [this] (https://jersey.java.net/documentation/latest/user-guide.html#d0e9571)
+
+````java
 env.jersey().register(new AuthorizationFilter());
-```
+````
