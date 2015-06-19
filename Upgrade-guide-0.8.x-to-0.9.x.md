@@ -9,40 +9,15 @@ See Diff [Working upgrade of example app from 8.1 to 9](https://github.com/dropw
    environment.jersey().register(RolesAllowedDynamicFeature.class);`
    ````
 
-3. Write a function that maps an `AuthFilter.Tuple` to a `SecurityContext`
+3. Create an Authorizer
 
     ````java
-    final String validUser = "testUser";
-    final String validRole = "admin";
-    final Function<AuthFilter.Tuple, SecurityContext> securityContextFunction =
-            new Function<AuthFilter.Tuple, SecurityContext>() {
-                @Override
-                public SecurityContext apply(final AuthFilter.Tuple input) {
-                    return new SecurityContext() {
-                        @Override
-                        public Principal getUserPrincipal() {
-                            return input.getPrincipal();
-                        }
-
-                        @Override
-                        public boolean isUserInRole(String role) {
-                            return getUserPrincipal() != null
-                                    && validUser.equals(getUserPrincipal().getName())
-                                    && validRole.equals(role);
-                        }
-
-                        @Override
-                        public boolean isSecure() {
-                            return input.getContainerRequestContext().getSecurityContext().isSecure();
-                        }
-
-                        @Override
-                        public String getAuthenticationScheme() {
-                            return SecurityContext.BASIC_AUTH;
-                        }
-                    };
-                }
-            };
+public class ExampleAuthorizer implements Authorizer<User> {
+    @Override
+    public boolean authorize(User user, String role) {
+        return user.getName().equals("good-guy") && role.equals("ADMIN");
+    }
+}
     ````
 
 4. Create an `AuthFilter` using your `Authenticator` and `SecurityContextFunction`
