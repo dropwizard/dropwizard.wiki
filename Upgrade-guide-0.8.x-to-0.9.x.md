@@ -12,12 +12,12 @@ See Diff [Working upgrade of example app from 8.1 to 9](https://github.com/dropw
 3. Create an Authorizer
 
     ````java
-public class ExampleAuthorizer implements Authorizer<User> {
-    @Override
-    public boolean authorize(User user, String role) {
+    public class ExampleAuthorizer implements Authorizer<User> {
+      @Override
+      public boolean authorize(User user, String role) {
         return user.getName().equals("good-guy") && role.equals("ADMIN");
+      }
     }
-}
     ````
 
 4. Create an `AuthFilter` using your `Authenticator` and `SecurityContextFunction`
