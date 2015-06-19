@@ -27,7 +27,7 @@ See Diff [Working upgrade of example app from 8.1 to 9](https://github.com/dropw
             new BasicCredentialAuthFilter.Builder<User, ExampleAuthenticator>()
                     .setAuthenticator(new ExampleAuthenticator())
                     .setRealm("SUPER SECRET STUFF")
-                    .setAuthorizer(new ExampleAuthorizer)
+                    .setAuthorizer(new ExampleAuthorizer())
                     .buildAuthFilter();
     ````
     
