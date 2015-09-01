@@ -49,4 +49,20 @@ See Diff [Working upgrade of example app from 8.1 to 9](https://github.com/dropw
     $ curl 'testUser:secret@localhost:8080/protected'
     Hey there, testUser. You know the secret!
     ````
-    
+
+# UnwrapValidatedValue Changes
+
+With the upgrade to Hibernate Validator 5.2.1.Final, the behavior of `@UnwrapValidatedValue` has slightly changed. In some situations, the annotations is now unnecessary. However, when inference is not possible and is ambiguous where the constraint annotation applies, a runtime exception is thrown. This is only a problem when dealing with contraints that can apply to both the wrapper and inner type like `@NotNull`. The fix is to explicitly set `false` or `true` for `@UnwrapValidatedValue`
+
+For instance if you previously had code like:
+
+```java
+@GET
+public String heads(@QueryParam("cheese") @NotNull IntParam secretSauce) {
+```
+Where `@NotNull` is meant to apply to wrapper type of `IntParam` and not the inner type of `Integer` (as `IntParam` will never yield a `null` integer). Hibernate Validator doesn't know this, but it does know that `@NotNull` can be applied to both `IntParam` and `Integer`, so in Dropwizard 0.9.x the previous code will now fail and must be changed to
+```java
+@GET
+public String heads(@QueryParam("cheese") @NotNull @UnwrapValidatedValue(false) IntParam secretSauce) {
+```
+For more information on the behavior changes, see [accompanying table for automatic value unwrapping](https://hibernate.atlassian.net/browse/HV-925)
