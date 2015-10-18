@@ -6,7 +6,7 @@ See Diff [Working upgrade of example app from 8.1 to 9](https://github.com/dropw
 2. In your `Application#run` add
    
    ````java
-   environment.jersey().register(RolesAllowedDynamicFeature.class);`
+   environment.jersey().register(RolesAllowedDynamicFeature.class);
    ````
 
 3. Create an Authorizer
