@@ -66,3 +66,7 @@ Where `@NotNull` is meant to apply to wrapper type of `IntParam` and not the inn
 public String heads(@QueryParam("cheese") @NotNull @UnwrapValidatedValue(false) IntParam secretSauce) {
 ```
 For more information on the behavior changes, see [accompanying table for automatic value unwrapping](https://hibernate.atlassian.net/browse/HV-925)
+
+# Logging boostrap
+
+If you configured console logging in your tests with a utility method shipped with Dropwizard, you should replace calls of `LoggingFactory.boostrap` to `BootstrapLogging.boostrap`.
