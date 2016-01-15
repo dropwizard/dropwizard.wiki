@@ -1,6 +1,6 @@
 # MigratingAuth
 
-See Diff [Working upgrade of example app from 8.1 to 9](https://github.com/dropwizard/dropwizard/compare/v0.8.1...carlo-rtr:upgradeDW8to9)
+See Diff [Working upgrade of example app from 0.8 to 0.9](https://github.com/dropwizard/dropwizard/compare/release/0.8.x...arteam:upgrade_auth_0.8_0.9)
 
 1. Any custom types representing a user need to implement the `Principal` interface
 2. In your `Application#run` add
