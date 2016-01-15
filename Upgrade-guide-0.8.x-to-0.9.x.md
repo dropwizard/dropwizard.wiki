@@ -67,6 +67,6 @@ public String heads(@QueryParam("cheese") @NotNull @UnwrapValidatedValue(false) 
 ```
 For more information on the behavior changes, see [accompanying table for automatic value unwrapping](https://hibernate.atlassian.net/browse/HV-925)
 
-# Logging boostrap
+# Logging bootstrap
 
-If you configured console logging in your tests with a utility method shipped with Dropwizard, you should replace calls of `LoggingFactory.boostrap` to `BootstrapLogging.boostrap`.
+If you configured console logging in your tests with a utility method shipped with Dropwizard, you should replace calls of `LoggingFactory.bootstrap` to `BootstrapLogging.bootstrap`.
