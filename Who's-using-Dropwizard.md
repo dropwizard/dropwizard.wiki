@@ -1,0 +1,34 @@
+Please add your company at the bottom of the list with a short entry if you're using Dropwizard!
+
+```markdown
+* [Company Name](https://example.com/)
+  * [Example blog post](https://example.com/blog/)
+  * [Related GitHub repositories](https://github.com/search?utf8=%E2%9C%93&q=dropwizard)
+```
+
+# List of companies using Dropwizard
+
+* [Uber](https://eng.uber.com/)
+  * [The Uber Engineering Tech Stack, Part I: The Foundation](https://eng.uber.com/tech-stack-part-one/)
+* [Yammer](https://eng.yammer.com/)
+  * https://github.com/yammer?query=dropwizard
+* [Palantir](https://www.palantir.com/)
+  * https://github.com/palantir?query=dropwizard
+* [Airbnb](http://nerds.airbnb.com/)
+  * [HTTP+JSON Services in Modern Java](http://nerds.airbnb.com/httpjson-services-in-modern-java/)
+  * [Airpal](http://nerds.airbnb.com/airpal/)
+* [Sky](https://corporate.sky.com/)
+  * [Fault tolerant microservices](http://www.slideshare.net/chbatey/fault-tolerant-microservices-skills-matter)
+* [Change.org](https://www.change.org/)
+* [Librato](http://blog.librato.com/)
+  * [SuperChief](http://blog.librato.com/posts/superchief)
+* [OpenStack](https://www.openstack.org/)
+  * [Monasca](https://wiki.openstack.org/wiki/Monasca)
+* [Rent the Runway](http://dresscode.renttherunway.com/blog)
+  * http://dresscode.renttherunway.com/blog?tag=Dropwizard
+* [FullContact](https://www.fullcontact.com/)
+  * [How We Used Immutable Servers to Simplify Our Cloud Infrastructure](https://www.fullcontact.com/blog/immutable-servers-benefits/)
+* [Riot Games](https://engineering.riotgames.com/)
+  * [The Riot Games API: Deep Dive](https://engineering.riotgames.com/news/riot-games-api-deep-dive)
+* [Gini](https://www.gini.net/en/)
+  * https://github.com/gini?query=dropwizard
