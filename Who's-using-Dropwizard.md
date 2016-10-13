@@ -38,3 +38,5 @@ Please add your company at the bottom of the list with a short entry if you're u
   * https://github.com/bazaarvoice?query=dropwizard
 * [Gilt Groupe](http://tech.gilt.com/)
   * [Production Ready Web Services with Dropwizard](https://slideshare.net/sullis/production-ready-web-services-with-dropwizard)
+* [General Electric](http://www.ge.com/)
+* [FireEye](https://www.fireeye.com/)
