@@ -34,3 +34,7 @@ Please add your company at the bottom of the list with a short entry if you're u
   * https://github.com/gini?query=dropwizard
 * [Fortitude Technologies](http://www.fortitudetec.com/)
   * [Fortitude gives Dropwizard presentation at DevIgnition](http://www.fortitudetec.com/blogs/2016/4/30/fortitude-gives-dropwizard-presentation-at-devignition)
+* [Bazaarvoice](http://www.bazaarvoice.com/)
+  * https://github.com/bazaarvoice?query=dropwizard
+* [Gilt Groupe](http://tech.gilt.com/)
+  * https://slideshare.net/sullis/production-ready-web-services-with-dropwizard
