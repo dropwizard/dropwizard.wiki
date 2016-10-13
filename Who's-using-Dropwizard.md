@@ -3,7 +3,7 @@ Please add your company at the bottom of the list with a short entry if you're u
 ```markdown
 * [Company Name](https://example.com/)
   * [Example blog post](https://example.com/blog/)
-  * [Related GitHub repositories](https://github.com/search?utf8=%E2%9C%93&q=dropwizard)
+  * [Related GitHub repositories](https://github.com/search?q=dropwizard)
 ```
 
 # List of companies using Dropwizard
