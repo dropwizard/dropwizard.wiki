@@ -37,4 +37,4 @@ Please add your company at the bottom of the list with a short entry if you're u
 * [Bazaarvoice](http://www.bazaarvoice.com/)
   * https://github.com/bazaarvoice?query=dropwizard
 * [Gilt Groupe](http://tech.gilt.com/)
-  * https://slideshare.net/sullis/production-ready-web-services-with-dropwizard
+  * [Production Ready Web Services with Dropwizard](https://slideshare.net/sullis/production-ready-web-services-with-dropwizard)
