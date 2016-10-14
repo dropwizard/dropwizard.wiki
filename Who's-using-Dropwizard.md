@@ -45,3 +45,4 @@ Please add your company at the bottom of the list with a short entry if you're u
   * [How To: Create Dropwizard Tasks](http://stdout.tradier.com/development/2014/05/27/how_to_create_dropwizard_tasks.html)
   * https://github.com/tradier?query=dropwizard
 * [HubSpot](https://product.hubspot.com)
+* [Gracenote](http://gracenote.com)
