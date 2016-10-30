@@ -46,3 +46,4 @@ Please add your company at the bottom of the list with a short entry if you're u
   * https://github.com/tradier?query=dropwizard
 * [HubSpot](https://product.hubspot.com)
 * [Gracenote](http://gracenote.com)
+* [Persistent Systems Limited] (https://www.persistent.com/)
