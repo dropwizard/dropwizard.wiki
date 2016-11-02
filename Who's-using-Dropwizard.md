@@ -47,3 +47,4 @@ Please add your company at the bottom of the list with a short entry if you're u
 * [HubSpot](https://product.hubspot.com)
 * [Gracenote](http://gracenote.com)
 * [Persistent Systems Limited] (https://www.persistent.com/)
+* [Instana] (https://www.instana.com/)
