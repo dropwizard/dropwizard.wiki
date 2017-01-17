@@ -49,3 +49,5 @@ Please add your company at the bottom of the list with a short entry if you're u
 * [Persistent Systems Limited] (https://www.persistent.com/)
 * [Instana] (https://www.instana.com/)
 * [Fedict] (http://www.fedict.belgium.be)
+* [meltmedia](https://www.meltmedia.com/)
+  * [Related GitHub repositories](https://github.com/meltmedia/?q=dropwizard&type=public)
