@@ -1,0 +1,19 @@
+Due to #1851, users must now add mockito as a test dependency
+
+```xml
+<dependency>
+    <groupId>org.mockito</groupId>
+    <artifactId>mockito-core</artifactId>
+    <version>2.7.6</version>
+    <scope>test</scope>
+</dependency>
+```
+Else become susceptible to the following error:
+
+```
+java.lang.NoClassDefFoundError: org/mockito/Mockito
+```
+
+---
+
+Due to #1695, Cli no longer allows exceptions to propagate, (which is a net positive), but I did have to rewrite my tests to no longer trap for exceptions but examine stderr.
