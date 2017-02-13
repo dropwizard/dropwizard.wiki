@@ -1,4 +1,4 @@
-Due to #1851, users must now add mockito as a test dependency
+Due to #[1851](https://github.com/dropwizard/dropwizard/pull/1851), users must now add mockito as a test dependency
 
 ```xml
 <dependency>
@@ -16,4 +16,4 @@ java.lang.NoClassDefFoundError: org/mockito/Mockito
 
 ---
 
-Due to #1695, Cli no longer allows exceptions to propagate, (which is a net positive), but I did have to rewrite my tests to no longer trap for exceptions but examine stderr.
+Due to #[1695](https://github.com/dropwizard/dropwizard/pull/1695), `Cli` no longer allows exceptions to propagate, (which is a net positive), but I did have to rewrite my tests to no longer trap for exceptions but examine stderr.
