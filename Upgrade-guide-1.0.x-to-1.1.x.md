@@ -17,3 +17,6 @@ java.lang.NoClassDefFoundError: org/mockito/Mockito
 ---
 
 Due to #[1695](https://github.com/dropwizard/dropwizard/pull/1695), `Cli` no longer allows exceptions to propagate, (which is a net positive), but I did have to rewrite my tests to no longer trap for exceptions but examine stderr.
+
+---
+If you used the Hibernate integration, you need to upgrade your data access code to Hibernate 5.2.7 from 5.1.0. Please see discussion of the change in [#1871](https://github.com/dropwizard/dropwizard/pull/1871). Hibernate provides a migration guide from 5.1 to 5.2 [here](https://github.com/hibernate/hibernate-orm/wiki/Migration-Guide---5.2).
