@@ -29,4 +29,4 @@ Checkout the [Hibernate 5.0 migration guide](https://github.com/hibernate/hibern
 
 ## Add missing `@Valid` annotations
 
-In 0.9.x, `@Validated` was sufficient to enable validation. In 1.0.x, it is [necessary](https://github.com/dropwizard/dropwizard/issues/2049#issuecomment-300038933) to include `@Valid` as well.
+In 0.9.x, `@Validated` was sufficient to enable validation. In 1.0.x, it is [necessary](https://github.com/dropwizard/dropwizard/pull/1251#issuecomment-142645734) to include `@Valid` as well.
