@@ -55,3 +55,4 @@ Please add your company at the bottom of the list with a short entry if you're u
   * [Related GitHub repositories](https://github.com/meltmedia/?q=dropwizard&type=public)
 * [UK Government Digital Service](https://gdstechnology.blog.gov.uk/)
   * [github repos](https://github.com/search?q=org%3Aalphagov+dropwizard)
+* [Graphhopper](https://github.com/graphhopper/graphhopper)
