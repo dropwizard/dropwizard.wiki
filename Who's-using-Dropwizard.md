@@ -56,3 +56,5 @@ Please add your company at the bottom of the list with a short entry if you're u
 * [UK Government Digital Service](https://gdstechnology.blog.gov.uk/)
   * [github repos](https://github.com/search?q=org%3Aalphagov+dropwizard)
 * [Graphhopper](https://github.com/graphhopper/graphhopper)
+* [Signal](https://signal.org)
+  * [Signal Server](https://github.com/signalapp/Signal-Server)
