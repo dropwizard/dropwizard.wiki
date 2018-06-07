@@ -58,3 +58,5 @@ Please add your company at the bottom of the list with a short entry if you're u
 * [Graphhopper](https://github.com/graphhopper/graphhopper)
 * [Signal](https://signal.org)
   * [Signal Server](https://github.com/signalapp/Signal-Server)
+* [Convey](https://getconvey.com/)
+  * https://github.com/getconvey?q=dropwizard
