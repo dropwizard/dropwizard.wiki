@@ -3,6 +3,8 @@ The full documentation is located [here](http://dropwizard.io/)
 
 This wiki should be used for documenting the upgrade process
 
+# [[Upgrade guide 1.3.x to 2.0.x]] (Unreleased)
+
 # [[Upgrade guide 1.0.x to 1.1.x]]
 
 # [[Upgrade guide 0.9.x to 1.0.x]]
