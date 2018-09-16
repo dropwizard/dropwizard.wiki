@@ -8,7 +8,13 @@ The following configuration options have been removed, so Dropwizard configurati
 
 ## Jersey Changes
 
-Todo
+Dropwizard has upgraded to the latest and greatest Jersey, but it has come at some migration cost:
+
+If one created a custom provider (eg: parse / write JSON differently, so a custom `JacksonJaxbJsonProvider` is written), you must annotate the class with the appropriate `@Consumes` and `@Produces` and register it with a Jersey `Feature` instead of an `AbstractBinder` if it been so previously.
+
+HK2 internal API has been updated, so if you previously had a `AbstractValueFactoryProvider`, that will need to migrate to a `AbstractValueParamProvider`
+
+Jersey Reactive Client API was updated to remove `RxClient`, as rx capabilities are built into the client. You only need to use Dropwizard's `buildRx` for client when you want a switch the default to something like rxjava 2's `Flowable`
 
 ## More Secure TLS
 
