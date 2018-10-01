@@ -63,3 +63,5 @@ Please add your company at the bottom of the list with a short entry if you're u
 * [iZettle](https://www.izettle.com/)
   * [Tidy up Dropwizard and JDBI with Kotlin](https://medium.com/izettle-engineering/tidy-up-dropwizard-and-jdbi-with-kotlin-50b6c0d1e20a)
   * [https://github.com/iZettle?q=dropwizard](https://github.com/iZettle?q=dropwizard)
+* [Skyscanner](https://skyscanner.net)
+  * [Enabling engineers at scale](https://medium.com/@SkyscannerEng/enabling-engineers-at-scale-8dc6b21c8a02)
