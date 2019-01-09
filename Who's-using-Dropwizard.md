@@ -67,3 +67,5 @@ Please add your company at the bottom of the list with a short entry if you're u
   * [Enabling engineers at scale](https://medium.com/@SkyscannerEng/enabling-engineers-at-scale-8dc6b21c8a02)
 * [OverOps](https://www.overops.com/)
   * [Java Bootstrap: Dropwizard vs. Spring Boot](https://blog.takipi.com/java-bootstrap-dropwizard-vs-spring-boot/)
+* [Next-Insurance](https://www.next-insurance.com/)
+  * [DropWizard Internals](http://www.softwarearchiblog.com/2017/09/dropwizard-internals.html)
