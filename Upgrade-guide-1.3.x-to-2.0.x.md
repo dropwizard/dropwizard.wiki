@@ -35,6 +35,16 @@ Enabled protocols: [TLSv1.2]
 Disabled protocols: [SSLv2Hello, SSLv3, TLSv1, TLSv1.1]
 ```
 
+## Jackson Changes
+
+`DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` is now disabled by default, so unrecognized fields will now be silently ignored. One can revert back to the 1.x behavior with:
+
+```java
+public void initialize(Bootstrap<ExampleConfiguration> bootstrap) {
+    bootstrap.getObjectMapper().enable(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES);
+}
+```
+
 ## Miscellaneous
 
 ### Improved validation message for min/max duration
