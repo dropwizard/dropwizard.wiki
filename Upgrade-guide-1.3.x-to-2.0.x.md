@@ -16,6 +16,56 @@ HK2 internal API has been updated, so if you previously had a `AbstractValueFact
 
 Jersey Reactive Client API was updated to remove `RxClient`, as rx capabilities are built into the client. You only need to use Dropwizard's `buildRx` for client when you want a switch the default to something like rxjava 2's `Flowable`
 
+### Context injection on fields in resource instances
+
+The given resource class has different behavior in Dropwizard 1.3 and Dropwizard 2.0 depending on how it is registered.
+
+```java
+@Path("/")
+@Produces(MediaType.APPLICATION_JSON)
+public class InfoResource {
+    @Context
+    UriInfo requestUri;
+
+    @GET
+    public String getInfo() {
+        return requestUri.getRequestUri().toString()
+    }
+}
+```
+
+There are two ways to register this resource:
+
+```java
+@Override
+public void run(InfoConfiguration configuration, Environment environment) {
+    // 1. Register an instance of the resource
+    environment.jersey().register(new InfoResource());
+
+    // 2. Register the class as a resource
+    environment.jersey().register(InfoResource.class);
+}
+```
+
+The first method (registering an instance) will now not work in Dropwizard 2.0. Migrating resource instances with field context injections to Dropwizard 2.0 involves pushing the field into a parameter in the desired endpoint
+
+```diff
+  @Path("/")
+  @Produces(MediaType.APPLICATION_JSON)
+  public class InfoResource {
+-     @Context
+-     UriInfo requestUri;
+  
+      @GET
+-     public String getInfo() {
++     public String getInfo(@Context UriInfo requestUri) {
+          return requestUri.getRequestUri().toString()
+      }
+  }
+```
+
+For more information see [#2781](https://github.com/dropwizard/dropwizard/issues/2781)
+
 ## More Secure TLS
 
 Dropwizard 2.0, by default, only allows cipher suites that support forward secrecy. The only cipher suites newly disabled are those under the `TLS_RSA_*` family. Clients who don't support forward secrecy (expected to be a small amount) may now find that they can't communicate with a Dropwizard 2.0 server. If necessary one can override what cipher suites are blacklisted using the `excludedCipherSuites` configuration option.
