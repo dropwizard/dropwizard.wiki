@@ -1,3 +1,40 @@
+## Dropwizard Bill of Materials (BOM)
+
+Starting with Dropwizard 2.0.0, the `io.dropwizard:dropwizard-bom` artifact only specifies the versions of the official Dropwizard modules but no transitive dependencies anymore.
+
+If you want to pin the transitive dependencies, you'll have to use the `io.dropwizard:dropwizard-dependencies` artifact.
+
+It can be used as parent POM, for which you can override individual dependency versions by setting certain Maven properties, see [`dropwizard-dependencies/pom.xml`](https://github.com/dropwizard/dropwizard/blob/6cfd68560c91d0b0a5682bdbb9f20eeaa09c398d/dropwizard-dependencies/pom.xml#L20-L68) for a complete list.
+```xml
+<parent>
+  <groupId>io.dropwizard</groupId>
+  <artifactId>dropwizard-dependencies</artifactId>
+  <version>2.0.0</version>
+</parent>
+
+<properties>
+  <!-- Use older version of Google Guava -->
+  <guava.version>28.0-jre</guava.version>
+</properties>
+```
+
+Alternatively, you can also import it as a regular BOM without the possibility to override specific transitive dependency versions with a Maven property:
+```xml
+<dependencyManagement>
+  <dependencies>
+    <dependency>
+      <groupId>io.dropwizard</groupId>
+      <artifactId>dropwizard-dependencies</artifactId>
+      <version>2.0.0</version>
+      <type>pom</type>
+      <scope>import</scope>
+    </dependency>
+  </dependencies>
+</dependencyManagement>
+```
+
+See also: [#2897](https://github.com/dropwizard/dropwizard/pull/2897)
+
 ## Removed Configuration Options
 
 The following configuration options have been removed, so Dropwizard configuration files should no longer use these options
@@ -6,9 +43,9 @@ The following configuration options have been removed, so Dropwizard configurati
 - `blockingTimeout`: was previously used as an internal jetty failsafe mechanism, [and that use case was no longer deemed necessary](https://github.com/eclipse/jetty.project/issues/2525). If one had previously used `blockingTimeout` to discard slow clients, please use the new configuration options `minRequestDataPerSecond` and `minResponseDataPerSecond`
 - `minRequestDataRate`: has been renamed to `minRequestDataPerSecond` and changed from a number to a size like "100 bytes"
 
-## Jersey Changes
+## Jersey
 
-Dropwizard has upgraded to the latest and greatest Jersey, but it has come at some migration cost:
+Dropwizard has upgraded to Eclipse Jersey 2.29, but it has come at some migration cost:
 
 If one created a custom provider (eg: parse / write JSON differently, so a custom `JacksonJaxbJsonProvider` is written), you must annotate the class with the appropriate `@Consumes` and `@Produces` and register it with a Jersey `Feature` instead of an `AbstractBinder` if it been so previously.
 
