@@ -71,3 +71,4 @@ Please add your company at the bottom of the list with a short entry if you're u
   * [DropWizard Internals [Hebrew]](http://www.softwarearchiblog.com/2017/09/dropwizard-internals.html)
 * [ClearTax](https://cleartax.in/)
 * [AI Analysis, Inc.](https://www.aianalysis.com/)
+* [Zoomcar](https://zoomcar.com/)
