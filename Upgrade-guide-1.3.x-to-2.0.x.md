@@ -132,6 +132,32 @@ public void initialize(Bootstrap<ExampleConfiguration> bootstrap) {
 }
 ```
 
+## Support for JDBI 2.x moved out of Dropwizard core modules
+
+The `dropwizard-jdbi` module has been moved out of Dropwizard core modules ([#2922](https://github.com/dropwizard/dropwizard/pull/2922)).
+
+The reason for this is that JDBI 2.x hasn't been updated since January 2017 and the `dropwizard-jdbi3` module, which targets its successor Jdbi 3.x, still is part of the Dropwizard core modules.
+
+If you want to keep using JDBI 2.x, you can change the Maven coordinates of `dropwizard-jdbi` as follows:
+
+```xml
+<!-- Old artifact coordinates -->
+<dependency>
+    <groupId>io.dropwizard</groupId>
+    <artifactId>dropwizard-jdbi</artifactId>
+    <version>2.0.0</version>
+</dependency>
+```
+```xml
+<!-- New artifact coordinates -->
+<dependency>
+    <groupId>io.dropwizard.modules</groupId>
+    <artifactId>dropwizard-jdbi</artifactId>
+    <version>2.0.0</version>
+</dependency>
+```
+
+
 ## Miscellaneous
 
 ### Improved validation message for min/max duration
