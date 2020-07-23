@@ -1,3 +1,7 @@
+# ⚠️ [The upgrade guide has been migrated into the regular documentation](https://www.dropwizard.io/en/release-2.0.x/manual/upgrade-notes/upgrade-notes-2_0_x.html)
+
+***
+
 ## Dropwizard Bill of Materials (BOM)
 
 Starting with Dropwizard 2.0.0, the `io.dropwizard:dropwizard-bom` artifact only specifies the versions of the official Dropwizard modules but no transitive dependencies anymore.
