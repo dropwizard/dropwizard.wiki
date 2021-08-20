@@ -76,3 +76,5 @@ Please add your company at the bottom of the list with a short entry if you're u
   * [RSAPI on GitHub](https://github.com/RailwayStations/RSAPI)
 * [Javahosting.ir](https://javahosting.ir)
   * [Example blog post](https://javahosting.ir/blog)
+* [DataStax](https://www.datastax.com/)
+  * [Stargate](https://stargate.io/) (https://github.com/stargate/stargate)
