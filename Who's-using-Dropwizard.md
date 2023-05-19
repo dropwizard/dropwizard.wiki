@@ -77,3 +77,5 @@ Please add your company at the bottom of the list with a short entry if you're u
 * [DataStax](https://www.datastax.com/)
   * [Stargate](https://stargate.io/) (https://github.com/stargate/stargate)
 * [Channel.io](https://channel.io/en)
+* [GCHQ](https://www.gchq.gov.uk)
+  * [Stroom](https://github.com/gchq/stroom)
